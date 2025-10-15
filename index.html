@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Player Premium</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" integrity="sha512-1ycn6IcaQQ40/MKBW2W4Rhis/DbILU74C1vSrLJxCq57o941Ym01SwNsOMqvEBFlcgUa6xLiPY/NS5R+E6ztJQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div id="background-blur"></div>
+
+    <div class="music-player">
+        <div class="cover-container">
+            <img id="song-cover" src="jazz.jpeg" alt="Capa do Álbum">
+        </div>
+
+        <div class="song-info">
+            <h2 id="song-title">Nome da Música</h2>
+            <p id="song-artist">Artista</p>
+            <p id="song-album" class="song-meta"></p> </div>
+
+        <audio id="audio-source"></audio>
+
+        <div class="progress-container">
+            <div class="progress-bar" id="progress-bar"></div>
+        </div>
+        <div class="time-info">
+            <span id="current-time">0:00</span>
+            <span id="duration">0:00</span>
+        </div>
+
+        <div class="controls">
+            <button id="repeat-btn" class="control-btn small" title="Repetir"><i class="fas fa-redo"></i></button>
+            <button id="prev-btn" class="control-btn" title="Anterior (←)"><i class="fas fa-backward"></i></button>
+            <button id="play-pause-btn" class="control-btn play" title="Play/Pause (Espaço)"><i class="fas fa-play"></i></button>
+            <button id="next-btn" class="control-btn" title="Próxima (→)"><i class="fas fa-forward"></i></button>
+            <button id="shuffle-btn" class="control-btn small" title="Aleatório"><i class="fas fa-random"></i></button>
+        </div>
+
+        <div class="volume-container">
+            <i class="fas fa-volume-down"></i>
+            <input type="range" id="volume-slider" min="0" max="1" step="0.01" value="0.8" title="Volume">
+            <i class="fas fa-volume-up"></i>
+        </div>
+        
+        <div id="playlist-container">
+            <div class="playlist-header">
+                <h3>Sua Playlist</h3>
+                <div id="genre-filters" class="filters">
+                    </div>
+            </div>
+            <ul id="playlist-list">
+                </ul>
+        </div>
+    </div>
+</body>
+</html>
